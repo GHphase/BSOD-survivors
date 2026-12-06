@@ -1,2 +1,0 @@
-# BSOD-survivors
-good game
